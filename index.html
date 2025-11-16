@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Проект: Анализ резюме из HeadHunter</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica,
+          Arial, sans-serif;
+        background: #ffffff;
+        color: #24292e;
+        line-height: 1.6;
+        padding: 20px;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      header {
+        border-bottom: 1px solid #e1e4e8;
+        padding-bottom: 20px;
+        margin-bottom: 40px;
+      }
+
+      h1 {
+        font-size: 2em;
+        font-weight: 600;
+        color: #24292e;
+        margin-bottom: 8px;
+      }
+
+      .subtitle {
+        font-size: 1em;
+        color: #586069;
+      }
+
+      .content {
+        padding: 0;
+      }
+
+      .task {
+        margin-bottom: 48px;
+        padding-bottom: 48px;
+        border-bottom: 1px solid #e1e4e8;
+      }
+
+      .task:last-child {
+        border-bottom: none;
+      }
+
+      .task h2 {
+        color: #24292e;
+        font-size: 1.5em;
+        font-weight: 600;
+        margin-bottom: 16px;
+      }
+
+      .task-number {
+        color: #586069;
+        font-weight: 400;
+        margin-right: 8px;
+      }
+
+      .plot-container {
+        background: #ffffff;
+        border: 1px solid #e1e4e8;
+        padding: 16px;
+        margin-top: 16px;
+      }
+
+      .plot-container img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      footer {
+        border-top: 1px solid #e1e4e8;
+        margin-top: 48px;
+        padding-top: 24px;
+        text-align: center;
+        color: #586069;
+        font-size: 0.9em;
+      }
+
+      .section-title {
+        font-size: 1.75em;
+        font-weight: 600;
+        color: #24292e;
+        margin: 48px 0 32px 0;
+        padding-bottom: 8px;
+        border-bottom: 2px solid #e1e4e8;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Проект: Анализ резюме из HeadHunter</h1>
+        <p class="subtitle">Разведывательный анализ данных и визуализация</p>
+      </header>
+
+      <div class="content">
+        <h2 class="section-title">Исследование зависимостей в данных</h2>
+
+        <!-- Задание 1 -->
+        <div class="task">
+          <h2>
+            <span class="task-number">Задание 1</span>Распределение возраста
+            соискателей
+          </h2>
+          <div class="plot-container">
+            <img
+              src="plots/Распределение возраста соискателей.png"
+              alt="Распределение возраста"
+            />
+          </div>
+        </div>
+
+        <!-- Задание 2 -->
+        <div class="task">
+          <h2>
+            <span class="task-number">Задание 2</span>Распределение опыта работы
+            соискателей
+          </h2>
+          <div class="plot-container">
+            <img
+              src="plots/Распределение опыта работы соискателей (до 50 лет опыта).png"
+              alt="Распределение опыта работы"
+            />
+          </div>
+        </div>
+
+        <!-- Задание 3 -->
+        <div class="task">
+          <h2>
+            <span class="task-number">Задание 3</span>Распределение желаемой
+            заработной платы
+          </h2>
+          <div class="plot-container">
+            <img
+              src="plots/Распределение желаемой заработной платы (до 500 тыс руб).png"
+              alt="Распределение ЗП"
+            />
+          </div>
+        </div>
+
+        <!-- Задание 4 -->
+        <div class="task">
+          <h2>
+            <span class="task-number">Задание 4</span>Медианная заработная плата
+            по уровню образования
+          </h2>
+          <div class="plot-container">
+            <img
+              src="plots/Медианная заработная плата по уровню образования.png"
+              alt="ЗП по образованию"
+            />
+          </div>
+        </div>
+
+        <!-- Задание 5 -->
+        <div class="task">
+          <h2>
+            <span class="task-number">Задание 5</span>Распределение заработной
+            платы по городам
+          </h2>
+          <div class="plot-container">
+            <img
+              src="plots/Распределение заработной платы по городам.png"
+              alt="ЗП по городам"
+            />
+          </div>
+        </div>
+
+        <!-- Задание 6 -->
+        <div class="task">
+          <h2>
+            <span class="task-number">Задание 6</span>Медианная ЗП: готовность к
+            переезду и командировкам
+          </h2>
+          <div class="plot-container">
+            <img
+              src="plots/Медианная ЗП в зависимости от готовности к переезду и командировкам.png"
+              alt="ЗП и мобильность"
+            />
+          </div>
+        </div>
+
+        <!-- Задание 7 -->
+        <div class="task">
+          <h2>
+            <span class="task-number">Задание 7</span>Тепловая карта: ЗП по
+            возрасту и образованию
+          </h2>
+          <div class="plot-container">
+            <img
+              src="plots/Тепловая карта Медианная ЗП по возрасту и образованию.png"
+              alt="Тепловая карта"
+            />
+          </div>
+        </div>
+
+        <!-- Задание 8 -->
+        <div class="task">
+          <h2>
+            <span class="task-number">Задание 8</span>Зависимость опыта работы
+            от возраста
+          </h2>
+          <div class="plot-container">
+            <img
+              src="plots/Зависимость опыта работы от возраста.png"
+              alt="Опыт и возраст"
+            />
+          </div>
+        </div>
+
+        <h2 class="section-title">Дополнительные графики (бонус)</h2>
+
+        <!-- Бонусный график 1 -->
+        <div class="task">
+          <h2>
+            <span class="task-number">Бонус 1</span>Медианная заработная плата
+            по полу и образованию
+          </h2>
+          <div class="plot-container">
+            <img
+              src="plots/Медианная заработная плата по полу и образованию.png"
+              alt="ЗП по полу и образованию"
+            />
+          </div>
+        </div>
+
+        <!-- Бонусный график 2 -->
+        <div class="task">
+          <h2>
+            <span class="task-number">Бонус 2</span>Влияние опыта работы на ЗП:
+            готовность к удаленной работе
+          </h2>
+          <div class="plot-container">
+            <img
+              src="plots/Влияние опыта работы на ЗП готовность к удаленной работе.png"
+              alt="ЗП, опыт и удаленка"
+            />
+          </div>
+        </div>
+
+        <h2 class="section-title">Очистка данных</h2>
+
+        <!-- График по z-отклонениям -->
+        <div class="task">
+          <h2>
+            <span class="task-number">Задание 6</span>Распределение возраста:
+            метод z-отклонений
+          </h2>
+          <div class="plot-container">
+            <img
+              src="plots/Распределение логарифма возраста с границами метода сигм.png"
+              alt="Z-отклонения возраста"
+            />
+          </div>
+        </div>
+      </div>
+
+      <footer></footer>
+    </div>
+  </body>
+</html>
